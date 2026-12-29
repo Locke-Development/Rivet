@@ -13,5 +13,112 @@ except as permitted by applicable law or written agreement.
 ============================================================
 -->
 
-<!doctype html>
-<html lang="en"><meta charset="utf-8"><title>Rivet</title><h1>Rivet</h1><p>Older edition. Private details have been removed from this revision.</p></html>
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="A recruiting system lists a new hire under a previous surname. The HR directory has a different name and a similar email. Rivet lets an operations team pause, resolve the identity question and record who approved the next step." name="description"/><title>Rivet | People operations</title>
+<style>
+:root{--navy:#071a26;--navy2:#102d3b;--ink:#1b3441;--teal:#2d8e87;--teal-light:#b8e5d9;--sand:#e3bf7a;--paper:#f6f7f5;--text:#455c69;--border:#dce4e4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);font:15px/1.62 -apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;color:var(--ink)}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:Georgia,Times New Roman,serif;font-weight:500;line-height:1.13}h1{font-size:clamp(50px,6.3vw,86px);letter-spacing:-.05em}h2{font-size:clamp(31px,3.6vw,49px);letter-spacing:-.033em}h3{font-size:21px}p{max-width:77ch}.wrap{width:min(1160px,calc(100% - 50px));margin:0 auto}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font:700 11px/1.5 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:#286a69;margin:0 0 19px}.kicker{color:var(--sand)}.btn{font-size:13px;font-weight:750;padding:14px 21px;border-radius:3px;display:inline-flex;align-items:center;justify-content:center}.btn-solid{background:#c9e4d6;color:#0b2935}.btn-ghost{border:1px solid #64818f;color:#fff}.btn-dark{background:#0c2c3b;color:#fff}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+header{background:#071824;border-bottom:1px solid #2b4350;color:#e9f2f2}.head{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:78px}.brand{font-size:14px;font-weight:800;letter-spacing:.22em;display:flex;gap:12px;align-items:center}.brand .mark{width:40px;height:40px;display:grid;place-items:center;border:1px solid #7eb8a9;color:#a8d6ca;font:600 26px Georgia,serif;border-radius:4px}.nav{display:flex;gap:24px;font-size:12px;align-items:center}.nav a:last-child{border:1px solid #5b7888;padding:11px 14px;border-radius:3px}
+.hero{background:radial-gradient(circle at 92% 20%,#1a5660,#0e3445 42%,#061a29 88%);color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-190px;top:-240px;width:650px;height:650px;border:1px solid #a9d2bf44;border-radius:50%;pointer-events:none}.hero .inner{display:grid;grid-template-columns:1.04fr .96fr;gap:68px;padding:92px 0 102px;align-items:center;position:relative;z-index:1}.hero h1 em{font-style:normal;color:#c6ecd6}.lead{font-size:19px;line-height:1.73;color:#d1e0e5}.hero .micro{font:italic 17px Georgia,serif;color:#bedcce;margin-top:22px}
+.diagram{border:1px solid #6b9198;border-radius:8px;padding:25px;background:linear-gradient(150deg,#0b2331,#1b3e4a);box-shadow:0 30px 70px #03131c99}.diagram>p{font-size:11px;letter-spacing:.15em;font-weight:800;color:#a7cac5;margin-bottom:20px}.sourceboxes{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.sourcebox{border:1px solid #44626d;background:#1f3c48;color:#e9f5f4;text-align:center;font-size:12px;font-weight:700;padding:11px 6px;border-radius:4px}.arrow{text-align:center;color:#d9be8c;font-size:25px;line-height:1.3}.hub{background:#d3eadc;color:#14313a;border-radius:5px;padding:17px 13px;text-align:center;box-shadow:0 4px 12px #00142230}.hub b{display:block;font-size:14px;letter-spacing:.09em}.hub span{font-size:12px;color:#3f6469}.downrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.downrow div{background:#233f49;border:1px solid #4b6c72;border-radius:4px;padding:11px 7px;text-align:center;font-size:12px;color:#d4e4e5}.diagram small{display:block;margin-top:18px;font-size:11px;color:#acc8d0}
+.metrics{background:white;border-bottom:1px solid var(--border)}.metrics .inner{display:grid;grid-template-columns:repeat(4,1fr)}.metric{border-right:1px solid var(--border);padding:24px 22px}.metric:first-child{padding-left:0}.metric:last-child{border-right:0}.metric b{display:block;font:500 29px/1.22 Georgia,serif;color:#123748}.metric span{display:block;font-size:12px;color:#65818b;margin-top:4px}
+section{padding:88px 0}.intro .split{display:grid;grid-template-columns:.95fr 1.05fr;gap:78px}.intro p{font-size:17px;color:#516b74}.rule{height:3px;width:58px;background:#56958e;margin-bottom:22px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:34px}.card{background:#fff;border:1px solid var(--border);padding:26px;border-radius:5px;min-height:226px}.card .count{font:500 20px Georgia,serif;color:#31837a}.card h3{margin:16px 0 12px}.card p{font-size:14px;color:#647987;margin:0}
+.pipeline{background:#e9efec}.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:9px;margin-top:30px}.step{border-top:3px solid #5e9a91;background:#fff;padding:18px 13px;min-height:146px}.step b{display:block;font:500 25px Georgia,serif;color:#1d5960}.step strong{display:block;font-size:13px;margin-top:9px}.step span{font-size:12px;color:#59717d}
+.dark{background:#102f3f;color:white}.dark .eyebrow{color:#b7dbd1}.dark h2{color:white}.dark p{color:#c8d8dd}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:70px}.checks{display:grid;gap:0}.check{border-bottom:1px solid #43626e;padding:15px 0;font-size:14px;display:flex;gap:14px}.check>div{min-width:0;overflow-wrap:break-word}.check b{display:block}.check span{color:#c5d5d9;font-size:12px}.tick{color:#9fd5bb}.quote{border-left:4px solid #54a39b;background:#fff;padding:26px 31px;font:italic 23px/1.48 Georgia,serif;color:#1b4650}
+.tablebox{background:#fff}.scroller{overflow-x:auto;border:1px solid var(--border);border-radius:5px;margin:33px 0 12px}.matrix{min-width:920px;width:100%;border-collapse:collapse;font-size:12px}.matrix th{text-align:left;background:#14394a;color:#fff;padding:15px 14px}.matrix td{padding:15px 13px;vertical-align:top;border-bottom:1px solid #e5ebeb}.matrix td:nth-child(2){background:#eaf5ee;color:#14434a;font-weight:700}.matrix tr:nth-child(even) td:not(:nth-child(2)){background:#f8faf9}.matrix tr:last-child td{border-bottom:0}.small{font-size:13px;color:#63818b}
+.caveats{background:#ebefed}.riskgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.risk{background:white;border-top:3px solid #c59c55;border-left:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border);padding:24px;min-height:165px}.risk strong{display:block;font-size:16px}.risk p{font-size:13px;color:#5e7580;margin-top:9px}
+.footer{background:#071b27;color:#c7d5d8;padding:47px 0}.footer .inner{display:flex;justify-content:space-between;gap:55px}.footer strong{letter-spacing:.15em;font-size:13px;color:#fff}.footer p{font-size:12px;margin:10px 0}.footer a{color:#bde0c9;text-decoration:underline}
+@media(max-width:1050px){.hero .inner,.intro .split,.twocol{grid-template-columns:1fr;gap:38px}.steps{grid-template-columns:repeat(4,1fr)}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:660px){.wrap{width:calc(100% - 30px)}.head{min-height:69px}.nav a:not(:last-child){display:none}.hero .inner{padding:65px 0}.lead{font-size:16px}.metrics .inner{grid-template-columns:repeat(2,1fr)}.metric{padding:18px 11px!important}.metric:nth-child(2){border-right:0}.metric b{font-size:24px}section{padding:60px 0}.cards,.riskgrid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.footer .inner{display:block}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{.btn{display:none!important}.diagram .arrow{font-size:12px}.check span:not(.tick){display:block;white-space:normal;overflow-wrap:break-word}body{background:white;font-size:12px;line-height:1.45}header,.actions,.footer{display:none}.wrap{width:100%;max-width:none}.hero{background:#123449!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.hero .inner{padding:22px 0;grid-template-columns:1.1fr .9fr;gap:22px}.hero h1{font-size:51px}.hero .lead{font-size:15px}.hero .micro{font-size:13px}.diagram{padding:14px}.diagram .sourcebox,.diagram .downrow div{font-size:9px;padding:8px 2px}.hub{padding:8px}.metrics .metric{padding:13px 13px}.metric b{font-size:22px}.metric span{font-size:9px}section{padding:24px 0;break-before:auto}.intro .split{grid-template-columns:.92fr 1.08fr;gap:28px}.intro p{font-size:13px}.cards{grid-template-columns:repeat(3,1fr)}.card{min-height:0;padding:13px;break-inside:avoid}.card h3{font-size:16px;margin:8px 0}.card p{font-size:11px}.pipeline,.dark,.caveats{print-color-adjust:exact;-webkit-print-color-adjust:exact}.steps{grid-template-columns:repeat(7,1fr)}.step{min-height:100px;padding:9px 5px}.step strong,.step span{font-size:9px}.step b{font-size:18px}.twocol{grid-template-columns:1fr 1fr;gap:30px}.dark p{font-size:12px}.check{padding:8px 0}.check span{font-size:10px}.quote{font-size:18px}.matrix{min-width:0;font-size:8.7px}.matrix th,.matrix td{padding:8px}.riskgrid{grid-template-columns:repeat(3,1fr)}.risk{min-height:0;padding:12px}.risk strong{font-size:12px}.risk p{font-size:10px}section,.card,.risk,.step{break-inside:avoid}.tablebox{break-before:page}}
+
+.rivet-showcase{background:#fff;padding:75px 0}.rivet-showcase .rivet-hero-shot{display:block;width:100%;max-width:1160px;border:1px solid #e4e9e7;border-radius:12px;box-shadow:0 14px 38px #102c3816}.rivet-originals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin:25px 0}.rivet-originals figure{margin:0;background:#f7faf8;border:1px solid #e1e8e4;border-radius:7px;padding:11px}.rivet-originals img{width:100%;height:auto;display:block;object-fit:contain}.rivet-originals figcaption{padding:9px 5px 2px;color:#486e72;font-size:12px;font-weight:700}@media(max-width:650px){.rivet-originals{grid-template-columns:1fr}}
+</style><style>
+.ld-guide{max-width:1080px;margin:2.25rem auto;padding:clamp(20px,4vw,52px);background:#faf8f2;color:#132c2a;border-radius:10px;font:normal 17px/1.65 system-ui,sans-serif;text-align:left;overflow-wrap:anywhere}
+.ld-guide h2,.ld-guide h3{font:600 clamp(24px,3vw,34px)/1.18 Georgia,serif;color:#152d2c;margin:1.5em 0 .55em;letter-spacing:-.02em}
+.ld-guide h2:first-child{margin-top:0}
+.ld-guide p,.ld-guide li,.ld-guide td,.ld-guide th{font:inherit;color:inherit;margin:0 0 1em}
+.ld-guide a,.ld-path a{color:#135850;text-decoration:underline;text-underline-offset:3px}
+.ld-guide table{width:100%;border-collapse:collapse;table-layout:auto;white-space:normal;margin:1.5rem 0;min-width:0}
+.ld-guide th,.ld-guide td{padding:.65em;border:1px solid #c3cdc8;background:transparent;text-align:left;vertical-align:top}
+.ld-guide th{font-weight:700;background:#e2ebe5}
+.ld-guide ul{padding-left:1.1rem}
+.ld-path{padding:16px;text-align:center;background:#f4f1e7;color:#323d37;font:600 15px/1.7 system-ui,sans-serif}
+.ld-guide a:focus-visible,.ld-path a:focus-visible{outline:3px solid #9e5921}
+@media(max-width:650px){.ld-guide{margin:1rem auto}.ld-guide table{font-size:14px}.ld-guide td,.ld-guide th{padding:5px}}
+</style></head><body>
+<header><div class="wrap head"><a class="brand" href="#top"><span class="mark">R</span> RIVET</a><nav class="nav"><a href="#product">Product</a><a href="#screenshots">Screens</a><a href="#engineering">Workflow</a><a href="#comparison">Competition</a><a href="https://github.com/Locke-Development/Rivet/blob/main/RELEASE.md">Release guide</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="wrap inner"><div><div class="eyebrow kicker">People operations • Product showcase • Sample and redacted screens</div><h1>People operations.<br/><em>Connected.</em></h1><p class="lead">A recruiting system lists a new hire under a previous surname. The HR directory has a different name and a similar email. Rivet lets an operations team pause, resolve the identity question and record who approved the next step.</p><div class="actions"><a class="btn btn-solid" href="https://github.com/Locke-Development/Rivet/blob/main/BROCHURE.md">Read the portfolio brochure</a><a class="btn btn-ghost" href="https://github.com/Locke-Development/Rivet/blob/main/COMPARISON.md">Compare workflows</a></div><p class="micro">A fictional handoff illustrates the checks a coordinator can make.</p></div>
+<div aria-label="Illustrative hiring journey" class="diagram" role="img"><div style="color:#f8faf8;background:#13263b;border-radius:18px;padding:32px;font-size:17px;line-height:1.6">ONBOARDING   /   EXAMPLE<h2 style="color:white;font-size:31px;margin:25px 0">One hire, two names</h2><p style="color:white">01   Check the match<br/>02   Confirm the plan<br/>03   Assign the exception</p></div></div>
+</div></div><div class="ld-path"><a href="https://github.com/Locke-Development/Rivet/blob/main/RELEASE.md">Release guide</a>   ·   <a href="https://github.com/Locke-Development/Rivet/discussions">Questions and ideas</a>   ·   <a href="https://github.com/Locke-Development/Rivet">GitHub</a></div>
+
+<section class="rivet-showcase" id="screenshots"><div class="wrap">
+<div class="eyebrow">APPROVED SHOWCASE / ACTUAL PRODUCT REFERENCES</div><h2>Rivet in use.</h2>
+<p>Explore five redacted application screens. This designed composite presents them together; original captures below are redacted to protect private identifiers.</p>
+<a href="https://github.com/Locke-Development/Rivet/blob/main/SCREENSHOTS.md"><img alt="Rivet showcase: designed composite derived from five user-supplied screenshots" class="rivet-hero-shot" loading="lazy" src="assets/rivet-showcase-composite.jpg"/></a>
+<div class="rivet-originals">
+<figure><a href="assets/people-ops-overview.png"><img alt="Actual Rivet People Operations Overview screenshot, operator activity and source IDs removed" loading="lazy" src="assets/people-ops-overview.png"/></a><figcaption>People Operations overview</figcaption></figure>
+<figure><a href="assets/employee-journey.png"><img alt="Actual Rivet Employee Journeys screenshot, personal fields redacted" loading="lazy" src="assets/employee-journey.png"/></a><figcaption>Employee Journeys</figcaption></figure>
+<figure><a href="assets/workflow-library.png"><img alt="Actual Rivet workflow library screenshot" loading="lazy" src="assets/workflow-library.png"/></a><figcaption>Workflow library and publish gates</figcaption></figure>
+<figure><a href="assets/visitor-intelligence-summary.png"><img alt="Actual Rivet Visitor Intelligence Summary, private metrics redacted" loading="lazy" src="assets/visitor-intelligence-summary.png"/></a><figcaption>Visitor Intelligence summary</figcaption></figure>
+</div>
+<p class="small">The composite is promotional artwork, not a pixel-identical application capture. The individual images are genuine, sanitized screenshots; <a href="https://github.com/Locke-Development/Rivet/blob/main/SCREENSHOTS.md"><u>the five-screen gallery</u></a> includes Navigation Paths and a description of each screen.</p>
+</div></section>
+
+
+
+
+
+
+
+<section class="ld-guide" id="engineering"><div id="product"><h2>Follow one handoff from recruiting to operations</h2>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Question for the team</th>
+<th>What to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intake</td>
+<td>Do both records refer to the same person?</td>
+<td>Matching decision and unresolved details</td>
+</tr>
+<tr>
+<td>Planning</td>
+<td>Which tasks apply to this hire?</td>
+<td>Selected workflow and version</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Who approved the plan?</td>
+<td>Named approver and conditions</td>
+</tr>
+<tr>
+<td>Exception</td>
+<td>What happens if the manager is unavailable?</td>
+<td>Open task, next owner and recorded reason</td>
+</tr>
+<tr>
+<td>Completion</td>
+<td>Can a colleague reconstruct the outcome?</td>
+<td>Decision history and completed work</td>
+</tr>
+</tbody>
+</table>
+<h2>Why the workflow version matters</h2>
+<p>If HR adds a new review step next week, a manager may need to explain why an earlier hire followed a shorter checklist. A versioned plan gives the reviewer a specific sequence to compare against the decisions made at the time.</p>
+<h2>Where a person remains responsible</h2>
+<p>A draft suggestion can help a coordinator summarize a mismatch. The reviewer still needs to examine the records and decide whether to proceed. The important result is a record of responsibility that another person can follow without reading private conversations.</p>
+<h2>What the showcase establishes</h2>
+<p>The gallery contains redacted application screens and a labeled composite. The example uses fictional details. Treat payroll, automatic equipment provisioning and updates to third-party systems as separate procurement questions. The showcase does not establish availability of a live connection to a particular employer’s systems.</p></div></section><section class="ld-guide" id="comparison"><h2>When a separate coordination tool makes sense</h2>
+<p><a href="https://www.bamboohr.com/platform/onboarding">BambooHR</a> offers onboarding checklists, assigned work and reminders within an HR platform. Teams that already handle every step there may prefer to keep a single workspace.</p>
+<p><a href="https://www.rippling.com/platform/automations">Rippling</a> shows teams the trigger, actions and people affected by an automation before publication. Compare that workflow with how Rivet records who resolved an exception after a plan began.</p>
+<p>Rivet is aimed at teams where hiring information crosses multiple systems and someone must resolve conflicting records before work continues. Compare how each tool handles a disputed identity, a change to an approved plan and an exception that still needs an owner.</p>
+<p><em>This comparison uses public product descriptions and fictional examples. Features depend on the plan and configuration. It reflects the publisher’s assessment, not an independent ranking or endorsement.</em></p></section><section class="ld-guide" id="feedback"><h2>Help improve Rivet</h2><p><strong>Where does a handoff most often lose its owner in your onboarding process?</strong> <a href="https://github.com/Locke-Development/Rivet/discussions">Share your suggestion in Discussions</a> or <a href="https://github.com/Locke-Development/Rivet/issues">report a problem</a>. Describe the step, what you expected and what happened. Posts are public. Use fictional examples and leave out names, documents, account details and screenshots containing personal information.</p></section></main><footer class="footer"><div class="ld-path"><p><a href="https://github.com/Locke-Development/Rivet">Product overview</a> · <a href="https://github.com/Locke-Development/Rivet/blob/main/RELEASE.md">Release guide</a> · <a href="https://lockedevelopment.com/">Locke Development</a></p></div></footer></body></html>
